@@ -1261,8 +1261,71 @@ html[data-theme="dark"] .page-home .about-wrap::after {
 .page-home .hero-mix h2.role { font-size: clamp(20px, 2.2vw, 34px); }
 /* Sobre el rosa flúor el gris de --text-soft se apaga: el subtítulo va en tinta */
 html:not([data-theme="dark"]) .page-home .hero-mix h2.role { color: var(--ink); }
-.page-home .hero-mix .hero-actions { gap: 14px; margin-top: 16px; }
-.page-home .hero-mix .hero-actions .pill { font-size: clamp(14px, 1.1vw, 17px); padding: 0.95em 1.6em; }
+/* Botones de la portada (30/11/2026): el CV es el único botón y las secciones van
+   como índice de texto con barras, igual que las etiquetas de las tarjetas. */
+.page-home .hero-mix .hero-actions { align-items: center; gap: 18px 30px; margin-top: 22px; }
+.page-home .hero-actions .hero-cv {
+  --cv-shadow: #1f9fd4;
+  gap: 0.6em;
+  padding: 0.8em 1.25em;
+  font-family: 'Archivo Black', sans-serif;
+  font-weight: 400;
+  font-size: clamp(15px, 1.15vw, 18px);
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  background: var(--ink);
+  color: var(--paper);
+  border: 3px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 5px 5px 0 var(--cv-shadow);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+html[data-theme="dark"] .page-home .hero-actions .hero-cv { background: var(--pink); color: var(--ink); border-color: var(--pink); }
+.page-home .hero-actions .hero-cv:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--cv-shadow); }
+.page-home .hero-actions .hero-cv:active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--cv-shadow); }
+.page-home .hero-cv-arrow { display: inline-block; transition: transform 0.2s var(--spring); }
+.page-home .hero-cv:hover .hero-cv-arrow { transform: translateY(3px); }
+
+.page-home .hero-index {
+  flex-basis: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  row-gap: 6px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 800;
+  font-size: clamp(13px, 1vw, 15px);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.page-home .hero-index a {
+  position: relative;
+  padding: 5px 3px;
+  color: var(--text);
+  text-decoration: none;
+  /* Subrayado de rotulador: al pasar por encima se llena y el texto se invierte */
+  background: linear-gradient(var(--text), var(--text)) 0 100% / 100% 2px no-repeat;
+  transition: background-size 0.18s ease, color 0.18s ease;
+}
+.page-home .hero-index a + a { margin-left: 1.5em; }
+.page-home .hero-index a + a::before {
+  content: '/';
+  position: absolute;
+  left: -1.05em;
+  color: var(--text);
+  opacity: 0.45;
+  pointer-events: none;
+}
+.page-home .hero-index a:hover,
+.page-home .hero-index a:focus-visible { background-size: 100% 100%; color: var(--bg); }
+.page-home .hero-index a:hover::before,
+.page-home .hero-index a:focus-visible::before { color: var(--text); }
+/* En móvil el índice cabe en una línea (si no, la segunda empezaría con una barra) */
+@media (max-width: 520px) {
+  .page-home .hero-index { font-size: 12px; letter-spacing: 0.03em; }
+  .page-home .hero-index a + a { margin-left: 1.1em; }
+  .page-home .hero-index a + a::before { left: -0.8em; }
+}
 .page-home .hero-mix > .hero-name    { grid-row: 2; }
 .page-home .hero-mix > .hero-dots    { grid-row: 3; }
 .page-home .hero-mix > .role         { grid-row: 4; }

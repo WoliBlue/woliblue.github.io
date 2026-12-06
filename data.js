@@ -70,13 +70,12 @@ const PROJECTS = {
       ],
       es: {
         title: 'Tourist Trap',
-        badge: 'TFM · YaloséGames',
         external: { label: 'Web de YaloséGames' },
         alt: 'Arte principal de Tourist Trap',
         summary: 'Simulador de Cocina Tycoon: lleva tu propio chiringuito andaluz, cocina a base de minijuegos y sobrevive a los clientes hambrientos.',
         highlights: [
-          'Gestión + Cocina en tiempo real',
-          'Minijuegos Variados de Cocina',
+          'Gestión y cocina en tiempo real',
+          'Minijuegos de cocina variados',
           'Eventos caóticos: gaviotas, incendios, tsunamis…'
         ],
         description: [
@@ -101,13 +100,12 @@ const PROJECTS = {
       },
       en: {
         title: 'Tourist Trap',
-        badge: 'Master’s thesis · YaloséGames',
         external: { label: 'YaloséGames website' },
         alt: 'Tourist Trap key art',
         summary: 'Cooking Tycoon sim: run your own Andalusian beach bar, cook through minigames and survive the hungry customers.',
         highlights: [
-          'Management + real-time Cooking',
-          'Varied Cooking Minigames',
+          'Management and real-time cooking',
+          'Varied cooking minigames',
           'Chaotic events: seagulls, fires, tsunamis…'
         ],
         description: [
@@ -577,7 +575,6 @@ const PROJECTS = {
       external: { url: 'https://github.com/WoliBlue/FigCraft-to-Unity' },
       es: {
         title: 'FigCraft to Unity',
-        badge: 'Herramienta · Unity',
         alt: 'Portada de FigCraft to Unity: las palabras FigCraft y Unity en letras recortadas de colores',
         summary: 'Paquete de Unity de código abierto que une FigCraft y Unity: captura la UI del juego en capas editables y devuelve los cambios del diseño a la escena.',
         description: [
@@ -602,7 +599,6 @@ const PROJECTS = {
       },
       en: {
         title: 'FigCraft to Unity',
-        badge: 'Tool · Unity',
         alt: 'FigCraft to Unity cover: the words FigCraft and Unity in colourful cut-out letters',
         summary: 'Open-source Unity package that links FigCraft and Unity: it captures the game UI as editable layers and brings design changes back into the scene.',
         description: [
@@ -643,7 +639,6 @@ const PROJECTS = {
       external: { url: 'https://www.marbellatrad.es/' },
       es: {
         title: 'MarbellaTrad',
-        badge: 'Rediseño web',
         alt: 'Portada del rediseño de la web de MarbellaTrad, traducciones juradas inglés-español en Marbella',
         summary: 'Rediseño de la web de una traductora-intérprete jurada de Marbella: más clara, con los pasos del trámite a la vista y pensada para el móvil.',
         description: [
@@ -668,7 +663,6 @@ const PROJECTS = {
       },
       en: {
         title: 'MarbellaTrad',
-        badge: 'Web redesign',
         alt: 'Home page of the MarbellaTrad website redesign, English-Spanish sworn translations in Marbella',
         summary: 'Redesign of the website of a sworn translator-interpreter in Marbella: clearer, with the steps of the process in plain view and built for mobile.',
         description: [
@@ -708,7 +702,6 @@ const PROJECTS = {
       ],
       es: {
         title: 'Web de YaloséGames',
-        badge: 'Web · Estudio',
         alt: 'Portada de la web de YaloséGames: logo del estudio y una imagen de Tourist Trap',
         summary: 'La web del estudio indie YaloséGames y de Tourist Trap: un chiringuito dibujado a mano, en HTML y CSS, bilingüe y con modo noche.',
         description: [
@@ -734,7 +727,6 @@ const PROJECTS = {
       },
       en: {
         title: 'YaloséGames website',
-        badge: 'Web · Studio',
         alt: 'Home page of the YaloséGames website: the studio logo and an image from Tourist Trap',
         summary: 'The website of the indie studio YaloséGames and of Tourist Trap: a hand-drawn beach bar in plain HTML and CSS, bilingual and with a night mode.',
         description: [
@@ -774,7 +766,6 @@ const PROJECTS = {
       ],
       es: {
         title: 'RestaurantOS',
-        badge: 'TFG · Medac Nova',
         alt: 'Logo de RestaurantOS',
         summary: 'App Android de pedidos y reservas para restaurantes, sin comisiones ni dependencia de plataformas de terceros.',
         description: [
@@ -798,7 +789,6 @@ const PROJECTS = {
       },
       en: {
         title: 'RestaurantOS',
-        badge: 'Capstone · Medac Nova',
         alt: 'RestaurantOS logo',
         summary: 'An Android ordering and booking app for restaurants, with no commissions and no dependency on third-party platforms.',
         description: [
@@ -841,7 +831,6 @@ const PROJECTS = {
       ],
       es: {
         title: 'Memorias de un Maestro',
-        badge: 'Libro',
         alt: 'Cubierta de Memorias de un Maestro. Crónicas y leyendas de Loja',
         summary: 'Maquetación y limpieza del libro de José Arenas Ropero, cronista oficial de Loja.<br>Memorias, crónicas, leyendas y poesía.',
         description: [
@@ -866,7 +855,6 @@ const PROJECTS = {
       },
       en: {
         title: 'Memorias de un Maestro',
-        badge: 'Book',
         alt: 'Cover of Memorias de un Maestro. Crónicas y leyendas de Loja',
         summary: 'Layout and text cleanup for the book by José Arenas Ropero, official chronicler of Loja.<br>Memoirs, chronicles, legends and poetry.',
         description: [
@@ -908,7 +896,6 @@ const PROJECTS = {
       ],
       es: {
         title: 'Playdate Music Player',
-        badge: 'Playdate · Lua',
         alt: 'Tarjeta de inicio del Playdate MP3 Player',
         summary: 'Reproductor de MP3 para la consola Playdate.<br>11 visualizadores en 1-bit, ambiente de lluvia y control con la manivela.',
         description: [
@@ -937,7 +924,6 @@ const PROJECTS = {
       },
       en: {
         title: 'Playdate Music Player',
-        badge: 'Playdate · Lua',
         alt: 'Playdate MP3 Player launcher card',
         summary: 'MP3 player for the Playdate console.<br>11 1-bit visualizers, rain ambience and crank controls.',
         description: [

@@ -299,7 +299,7 @@ function coverMarkup(cover, langData, lang) {
   }
   const tintClass = cover.tint && cover.tint !== 'default' ? ` tint-${cover.tint}` : '';
   return `<div class="card-thumb placeholder${tintClass}">${badgeHtml}
-    <span class="ph-icon">🖼</span>${t(lang, 'placeholder.pending')}<br>${cover.note}
+    ${t(lang, 'placeholder.pending')}<br>${cover.note}
   </div>`;
 }
 
@@ -395,7 +395,6 @@ function featuredMarkup(item, lang) {
       ${d.badge ? `<span class="badge">${d.badge}</span>` : ''}
     </a>
     <div class="featured-body">
-      <p class="featured-label">${t(lang, 'featured.label')}</p>
       <h4 class="featured-title"${titleStyle(item)}>${d.title}</h4>
       <p class="featured-summary">${d.summary}</p>
       ${highlights ? `<ul class="featured-highlights">${highlights}</ul>` : ''}

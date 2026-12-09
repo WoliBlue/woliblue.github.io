@@ -339,25 +339,29 @@ const PROJECTS = {
       cover: { type: 'image', src: 'assets/img/ows/cover.jpg' },
       ticket: 'assets/img/entradas/offline-working-sheep.webp',
       banner: { wide: 'assets/img/banners/ows-ancho.webp', narrow: 'assets/img/banners/ows-movil.webp', wideDark: 'assets/img/banners/ows-oscuro-ancho.webp', narrowDark: 'assets/img/banners/ows-oscuro-movil.webp' },
+      video: { src: 'assets/video/ows-trailer.mp4', poster: 'assets/img/ows/trailer-poster.jpg', label: { es: '▶ Ver tráiler', en: '▶ Watch trailer' } },
       gallery: [
+        { video: 'assets/video/ows-trailer.mp4', poster: 'assets/img/ows/trailer-poster.jpg' },
+        { video: 'assets/video/ows-gameplay.mp4', poster: 'assets/img/ows/gameplay-poster.jpg' },
         'assets/img/ows/menu.webp',
-        'assets/img/ows/tu-mesa.webp',
-        'assets/img/ows/sala-descanso.webp',
-        'assets/img/ows/almacen-azul.webp',
-        'assets/img/ows/pasillo-norte.webp',
-        'assets/img/ows/ganaderia.webp',
-        'assets/img/ows/oficina-mutante.webp',
-        'assets/img/ows/sala-domino.webp',
-        'assets/img/ows/eslogan.webp',
-        'assets/img/ows/sala-grande.webp',
-        'assets/img/ows/puzle.webp',
-        'assets/img/ows/conferencias.webp',
-        'assets/img/ows/sala-puzle2.webp',
-        'assets/img/ows/pasillo-final.webp',
-        'assets/img/ows/robot-sospecha.webp',
-        'assets/img/ows/robot-persigue.webp',
-        'assets/img/ows/robots-sala-grande.webp',
-        'assets/img/ows/pantalla-carga.webp'
+        'assets/img/ows/intro-pc.webp',
+        'assets/img/ows/tazas.webp',
+        'assets/img/ows/tarjeta-azul.webp',
+        'assets/img/ows/robot-esquina.webp',
+        'assets/img/ows/correr-estamina.webp',
+        'assets/img/ows/lanzar-taza.webp',
+        'assets/img/ows/aturdir-logro.webp',
+        'assets/img/ows/cafeteria.webp',
+        'assets/img/ows/puzle-1.webp',
+        'assets/img/ows/robot-amigo.webp',
+        'assets/img/ows/rincon-ows.webp',
+        'assets/img/ows/logro-pulsador.webp',
+        'assets/img/ows/rincon-secreto.webp',
+        'assets/img/ows/puzle-2.webp',
+        'assets/img/ows/final-pasillo.webp',
+        'assets/img/ows/final-oficina.webp',
+        'assets/img/ows/final-robot.webp',
+        'assets/img/ows/opciones-audio.webp'
       ],
       es: {
         title: 'Offline Working Sheep',
@@ -365,14 +369,17 @@ const PROJECTS = {
         summary: 'Te echas una siesta en el trabajo y, al despertar, las ovejas-robot de tu empresa se han rebelado. Eres el único en la oficina, así que te toca escapar.',
         description: [
           'Te echas una siesta en el descanso del almuerzo y, al despertar, tu ordenador está lleno de notificaciones: las Ovejabots que fabrica tu empresa se han sublevado. Eres el único que sigue trabajando en presencial (por vivir lo bastante cerca), así que te toca escapar.',
-          'Con las Smart Glasses de la empresa hablas por «Sheepcord» con tu superior, que te guía desde la comodidad de su casa. Cada zona alterna sigilo, puzle y un respiro: esconderte en los cubículos, estudiar las rutas de los robots y resolver puzles de trayectoria con los GOAT para conseguir las tres keycards. Solo tienes una carga de pistola aturdidora.',
-          'Los enemigos (RAN, LAMB, GOAT… los acrónimos son a propósito) funcionan con una máquina de estados: patrulla, sospecha, persecución, búsqueda y aturdido. Inspirado en The Stanley Parable, Severance y The Beginner’s Guide.'
+          'Te guía la voz de tu Superior, que te llama por teléfono y comenta con humor la empresa mientras te ayuda a escapar. El juego son cinco bloques con la misma estructura (respiro, sigilo y puzle): esconderte en los cubículos, estudiar las rondas de los robots y resolver puzles de trayectoria con los GOAT para conseguir las tres keycards. Solo tienes una carga de pistola aturdidora (4 segundos), y solo se recarga en las cajas de fusibles.',
+          'Los enemigos (RAN, LAMB, GOAT…) funcionan con una máquina de estados: patrulla, sospecha, persecución, búsqueda, investigar y aturdido. Ven hasta 9 m y sospechan a 14 m, oyen tus pasos y las tazas que lanzas para distraerlos, y un aviso en el HUD te dice si te han visto aunque no los tengas delante.',
+          'El sigilo se apoya en correr (con estamina), agacharse y el ruido de los pasos; hay puntos de control antes de cada reto, menús con ratón y mando, ajustes de audio, 16 logros, el objetivo siempre en pantalla y rincones extra como una cafetería, un robot amigo y un rincón secreto. Inspirado en The Stanley Parable, Severance y The Beginner’s Guide.'
         ],
         role: [
           'Proyecto individual',
-          'Game design completo: high concept, GDD y biblia narrativa',
-          'Máquinas de estado de la IA',
+          'Game design completo: high concept, GDD (con oposiciones, tutorial y diseño de niveles) y biblia narrativa',
+          'Sigilo: estamina, ruido, oído y conos de visión',
+          'Máquinas de estado de la IA de los Ovejabots',
           'Diseño de niveles con camino crítico',
+          'Menús, HUD, logros y puntos de control',
           'Desarrollo en Unity'
         ],
         tags: ['Unity', 'Sigilo', 'Puzles', 'Proyecto individual'],
@@ -386,9 +393,11 @@ const PROJECTS = {
         controls: [
           'WASD / Stick — moverse',
           'E / Y — interactuar',
-          'Ctrl / B — agacharse',
+          'Shift / L3 — correr (gasta estamina)',
+          'Ctrl o C / R3 — agacharse',
+          'Espacio / A — saltar',
           'Click izquierdo / Gatillo derecho — pistola aturdidora',
-          'Click derecho, R / Gatillo izquierdo — rotar objeto'
+          'Click derecho, R / Gatillo izquierdo — rotar objeto o pieza del puzle'
         ]
       },
       en: {
@@ -397,14 +406,17 @@ const PROJECTS = {
         summary: 'You nap through your lunch break and wake up to find your company’s robot sheep have rebelled. You’re the only one in the office, so it’s on you to escape.',
         description: [
           'You take a nap during your lunch break and wake up to a computer full of notifications: the Sheepbots your company builds have risen up. You’re the only one still working on-site (because you live close enough), so it’s on you to escape.',
-          'Through the company’s Smart Glasses you talk on “Sheepcord” with your manager, who guides you from the comfort of home. Each area alternates stealth, puzzle and a breather: hide in the cubicles, study the robots’ routes and solve trajectory puzzles with the GOATs to get all three keycards. You only get one stun-gun charge.',
-          'The enemies (RAN, LAMB, GOAT… the acronyms are on purpose) run on a state machine: patrol, suspicious, chase, search and stunned. Inspired by The Stanley Parable, Severance and The Beginner’s Guide.'
+          'The voice of your Superior guides you: they call you on the phone and make jokes about the company while helping you escape. The game is five blocks with the same structure (breather, stealth and puzzle): hide in the cubicles, study the robots’ rounds and solve trajectory puzzles with the GOATs to get all three keycards. You only get one stun-gun charge (4 seconds), and it only recharges at the fuse boxes.',
+          'The enemies (RAN, LAMB, GOAT…) run on a state machine: patrol, suspicious, chase, search, investigate and stunned. They see up to 9 m and get suspicious at 14 m, hear your footsteps and the mugs you throw to distract them, and a HUD warning tells you whether they’ve spotted you even when they’re out of view.',
+          'Stealth relies on running (with stamina), crouching and footstep noise; there are checkpoints before every challenge, mouse and gamepad menus, audio settings, 16 achievements, an always-visible objective and extra corners like a cafeteria, a friendly robot and a secret nook. Inspired by The Stanley Parable, Severance and The Beginner’s Guide.'
         ],
         role: [
           'Solo project',
-          'Full game design: high concept, GDD and narrative bible',
-          'AI state machines',
+          'Full game design: high concept, GDD (with opposition, tutorial and level design) and narrative bible',
+          'Stealth: stamina, noise, hearing and vision cones',
+          'State machines for the Sheepbots’ AI',
           'Level design with a critical path',
+          'Menus, HUD, achievements and checkpoints',
           'Development in Unity'
         ],
         tags: ['Unity', 'Stealth', 'Puzzles', 'Solo project'],
@@ -418,9 +430,11 @@ const PROJECTS = {
         controls: [
           'WASD / Stick — move',
           'E / Y — interact',
-          'Ctrl / B — crouch',
+          'Shift / L3 — run (uses stamina)',
+          'Ctrl or C / R3 — crouch',
+          'Space / A — jump',
           'Left click / Right trigger — stun gun',
-          'Right click, R / Left trigger — rotate item'
+          'Right click, R / Left trigger — rotate item or puzzle piece'
         ]
       }
     },

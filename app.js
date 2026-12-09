@@ -544,7 +544,8 @@ function renderDetail(lang) {
     links.push(`<a class="pill" href="${item.repo}" target="_blank" rel="noopener">${t(lang, 'detail.repo')} ↗</a>`);
   }
   if (!links.length && item.video) {
-    links.push(`<button type="button" class="pill pill-accent" data-play-video="${item.video.src}" data-poster="${item.video.poster || ''}">${t(lang, 'featured.trailer')}</button>`);
+    const videoLabel = item.video.label ? item.video.label[lang] : t(lang, 'featured.trailer');
+    links.push(`<button type="button" class="pill pill-accent" data-play-video="${item.video.src}" data-poster="${item.video.poster || ''}">${videoLabel}</button>`);
   }
   const externalHtml = links.join('');
 
